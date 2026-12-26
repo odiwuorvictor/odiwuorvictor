@@ -3,10 +3,10 @@
 Computer Science
 
 Interested in systems - how they behave under load,  
-how they fail, and how they recover.
+how they fail and how they recover.
 
 This space contains selected public work,  
-experiments, pressure tests, and evolving ideas.
+experiments, pressure tests & evolving ideas.
 
 Contact: 
 odiwuor.victor@outlook.com
