@@ -1,6 +1,6 @@
-## ODIWUOR VICTOR 
+### ODIWUOR VICTOR 
 
-Computer Science
+Computer Science.      
 
 Interested in systems - how they behave under load,  
 how they fail and how they recover.
@@ -11,5 +11,5 @@ experiments, pressure tests & evolving ideas.
 Contact: 
 odiwuor.victor@outlook.com
 
-## ACTIVITY
+### ACTIVITY
 Experimenting with constraints, exploring trade-offs & refining abstractions.
