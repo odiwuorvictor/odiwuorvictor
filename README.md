@@ -1,4 +1,4 @@
-## Odiwuor Victor 
+## ODIWUOR VICTOR 
 
 Computer Science
 
@@ -11,5 +11,5 @@ experiments, pressure tests & evolving ideas.
 Contact: 
 odiwuor.victor@outlook.com
 
-## Activity
+## ACTIVITY
 Experimenting with constraints, exploring trade-offs & refining abstractions.
